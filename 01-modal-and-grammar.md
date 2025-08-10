@@ -1,4 +1,4 @@
-# Overview Plan
+# Modal Editing; Grammar
 
 - Live in `normal` mode
 - Think in `operator` + `motion` + `text-object` + `count`

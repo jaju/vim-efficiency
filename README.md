@@ -1,4 +1,4 @@
-# Vim (Neovim, really!) Efficiency Plan
+# Vim (Neovim tilted) Efficiency Plan
 
 Learn the tricks for a better life. Created in the AI age.
 

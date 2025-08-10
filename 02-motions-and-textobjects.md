@@ -72,3 +72,30 @@ Tip: Objects work in operator-pending and visual commands - `ci"`, `vi)` etc.
 
 - `ip`, `ap` - in/around paragraphs
 - `is`, `as` - in/around sentences
+
+## Treesitter Text Objects
+
+### Functions
+
+- `af`, `if` - in/around functions
+- `ac`, `ic` - in/around classes
+- `aa`, `ia` - in/around arguments to functions
+
+```python
+# Select
+# - function body with `vif`
+# - entire function with `vaf`
+def foo(x):
+  print(f"We have a winner: {x}")
+
+# Select
+# - class inner body with `vic`
+# - entire class with `vac`
+# - Note: can use function text-object selectors in classes too.
+class Bar:
+  def __init__():
+    pass
+
+  def baz(x, y, z):
+    print(f"Class-ic! We have a winners: {x}, {y} and {z}")
+```
